@@ -71,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/TulsiKeswani/Leetcode_problems_solutions/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [1539-kth-missing-positive-number](https://github.com/TulsiKeswani/Leetcode_problems_solutions/tree/master/1539-kth-missing-positive-number) |
 | [1572-matrix-diagonal-sum](https://github.com/TulsiKeswani/Leetcode_problems_solutions/tree/master/1572-matrix-diagonal-sum) |
+| [1589-maximum-sum-obtained-of-any-permutation](https://github.com/TulsiKeswani/Leetcode_problems_solutions/tree/master/1589-maximum-sum-obtained-of-any-permutation) |
 | [1732-find-the-highest-altitude](https://github.com/TulsiKeswani/Leetcode_problems_solutions/tree/master/1732-find-the-highest-altitude) |
 | [1901-find-a-peak-element-ii](https://github.com/TulsiKeswani/Leetcode_problems_solutions/tree/master/1901-find-a-peak-element-ii) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/TulsiKeswani/Leetcode_problems_solutions/tree/master/1979-find-greatest-common-divisor-of-array) |
@@ -121,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0442-find-all-duplicates-in-an-array](https://github.com/TulsiKeswani/Leetcode_problems_solutions/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0881-boats-to-save-people](https://github.com/TulsiKeswani/Leetcode_problems_solutions/tree/master/0881-boats-to-save-people) |
 | [0912-sort-an-array](https://github.com/TulsiKeswani/Leetcode_problems_solutions/tree/master/0912-sort-an-array) |
+| [1589-maximum-sum-obtained-of-any-permutation](https://github.com/TulsiKeswani/Leetcode_problems_solutions/tree/master/1589-maximum-sum-obtained-of-any-permutation) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -220,6 +222,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0324-wiggle-sort-ii](https://github.com/TulsiKeswani/Leetcode_problems_solutions/tree/master/0324-wiggle-sort-ii) |
 | [0410-split-array-largest-sum](https://github.com/TulsiKeswani/Leetcode_problems_solutions/tree/master/0410-split-array-largest-sum) |
 | [0881-boats-to-save-people](https://github.com/TulsiKeswani/Leetcode_problems_solutions/tree/master/0881-boats-to-save-people) |
+| [1589-maximum-sum-obtained-of-any-permutation](https://github.com/TulsiKeswani/Leetcode_problems_solutions/tree/master/1589-maximum-sum-obtained-of-any-permutation) |
 ## Binary Search
 |  |
 | ------- |
@@ -303,6 +306,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1109-corporate-flight-bookings](https://github.com/TulsiKeswani/Leetcode_problems_solutions/tree/master/1109-corporate-flight-bookings) |
 | [1248-count-number-of-nice-subarrays](https://github.com/TulsiKeswani/Leetcode_problems_solutions/tree/master/1248-count-number-of-nice-subarrays) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/TulsiKeswani/Leetcode_problems_solutions/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
+| [1589-maximum-sum-obtained-of-any-permutation](https://github.com/TulsiKeswani/Leetcode_problems_solutions/tree/master/1589-maximum-sum-obtained-of-any-permutation) |
 | [1732-find-the-highest-altitude](https://github.com/TulsiKeswani/Leetcode_problems_solutions/tree/master/1732-find-the-highest-altitude) |
 | [2574-left-and-right-sum-differences](https://github.com/TulsiKeswani/Leetcode_problems_solutions/tree/master/2574-left-and-right-sum-differences) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/TulsiKeswani/Leetcode_problems_solutions/tree/master/3737-count-subarrays-with-majority-element-i) |
