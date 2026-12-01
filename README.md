@@ -262,6 +262,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/TulsiKeswani/Leetcode_problems_solutions/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/TulsiKeswani/Leetcode_problems_solutions/tree/master/0070-climbing-stairs) |
 | [0231-power-of-two](https://github.com/TulsiKeswani/Leetcode_problems_solutions/tree/master/0231-power-of-two) |
+| [0258-add-digits](https://github.com/TulsiKeswani/Leetcode_problems_solutions/tree/master/0258-add-digits) |
 | [0263-ugly-number](https://github.com/TulsiKeswani/Leetcode_problems_solutions/tree/master/0263-ugly-number) |
 | [0273-integer-to-english-words](https://github.com/TulsiKeswani/Leetcode_problems_solutions/tree/master/0273-integer-to-english-words) |
 | [0412-fizz-buzz](https://github.com/TulsiKeswani/Leetcode_problems_solutions/tree/master/0412-fizz-buzz) |
@@ -330,6 +331,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Number Theory
 |  |
 | ------- |
+| [0258-add-digits](https://github.com/TulsiKeswani/Leetcode_problems_solutions/tree/master/0258-add-digits) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/TulsiKeswani/Leetcode_problems_solutions/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/TulsiKeswani/Leetcode_problems_solutions/tree/master/3658-gcd-of-odd-and-even-sums) |
 ## Simulation
@@ -338,6 +340,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/TulsiKeswani/Leetcode_problems_solutions/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/TulsiKeswani/Leetcode_problems_solutions/tree/master/0059-spiral-matrix-ii) |
 | [0067-add-binary](https://github.com/TulsiKeswani/Leetcode_problems_solutions/tree/master/0067-add-binary) |
+| [0258-add-digits](https://github.com/TulsiKeswani/Leetcode_problems_solutions/tree/master/0258-add-digits) |
 | [0412-fizz-buzz](https://github.com/TulsiKeswani/Leetcode_problems_solutions/tree/master/0412-fizz-buzz) |
 | [3612-process-string-with-special-operations-i](https://github.com/TulsiKeswani/Leetcode_problems_solutions/tree/master/3612-process-string-with-special-operations-i) |
 ## Heap (Priority Queue)
