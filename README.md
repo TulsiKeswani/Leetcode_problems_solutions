@@ -83,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2190-most-frequent-number-following-key-in-an-array](https://github.com/TulsiKeswani/Leetcode_problems_solutions/tree/master/2190-most-frequent-number-following-key-in-an-array) |
 | [2574-left-and-right-sum-differences](https://github.com/TulsiKeswani/Leetcode_problems_solutions/tree/master/2574-left-and-right-sum-differences) |
 | [2643-row-with-maximum-ones](https://github.com/TulsiKeswani/Leetcode_problems_solutions/tree/master/2643-row-with-maximum-ones) |
+| [2974-minimum-number-game](https://github.com/TulsiKeswani/Leetcode_problems_solutions/tree/master/2974-minimum-number-game) |
 | [3159-find-occurrences-of-an-element-in-an-array](https://github.com/TulsiKeswani/Leetcode_problems_solutions/tree/master/3159-find-occurrences-of-an-element-in-an-array) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/TulsiKeswani/Leetcode_problems_solutions/tree/master/3737-count-subarrays-with-majority-element-i) |
 ## Two Pointers
@@ -126,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0881-boats-to-save-people](https://github.com/TulsiKeswani/Leetcode_problems_solutions/tree/master/0881-boats-to-save-people) |
 | [0912-sort-an-array](https://github.com/TulsiKeswani/Leetcode_problems_solutions/tree/master/0912-sort-an-array) |
 | [1589-maximum-sum-obtained-of-any-permutation](https://github.com/TulsiKeswani/Leetcode_problems_solutions/tree/master/1589-maximum-sum-obtained-of-any-permutation) |
+| [2974-minimum-number-game](https://github.com/TulsiKeswani/Leetcode_problems_solutions/tree/master/2974-minimum-number-game) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -346,12 +348,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/TulsiKeswani/Leetcode_problems_solutions/tree/master/0067-add-binary) |
 | [0258-add-digits](https://github.com/TulsiKeswani/Leetcode_problems_solutions/tree/master/0258-add-digits) |
 | [0412-fizz-buzz](https://github.com/TulsiKeswani/Leetcode_problems_solutions/tree/master/0412-fizz-buzz) |
+| [2974-minimum-number-game](https://github.com/TulsiKeswani/Leetcode_problems_solutions/tree/master/2974-minimum-number-game) |
 | [3612-process-string-with-special-operations-i](https://github.com/TulsiKeswani/Leetcode_problems_solutions/tree/master/3612-process-string-with-special-operations-i) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/TulsiKeswani/Leetcode_problems_solutions/tree/master/0347-top-k-frequent-elements) |
 | [0912-sort-an-array](https://github.com/TulsiKeswani/Leetcode_problems_solutions/tree/master/0912-sort-an-array) |
+| [2974-minimum-number-game](https://github.com/TulsiKeswani/Leetcode_problems_solutions/tree/master/2974-minimum-number-game) |
 ## Merge Sort
 |  |
 | ------- |
