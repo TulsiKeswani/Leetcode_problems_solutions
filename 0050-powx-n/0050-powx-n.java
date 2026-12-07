@@ -1,10 +1,14 @@
 class Solution {
-    public double myPow(double x, int n) {
+    public double myPowUtil(double x,int n){
         if(n == 0) return 1;
-        double halfPow = myPow(x,Math.abs(n/2));
-        double fullPow = halfPow * halfPow;
-        fullPow = n % 2 == 0 ? fullPow : fullPow * x;
 
-        return n < 0 ? (1 / fullPow) : fullPow;
+        double halfPow = myPowUtil(x, n / 2);
+
+        return halfPow * halfPow * ((n % 2 == 0) ? 1 : x);
+    }
+    public double myPow(double x, int n) {
+        double pow = myPowUtil(x,Math.abs(n));
+
+        return n < 0 ? 1.0 / pow : pow;
     }
 }
