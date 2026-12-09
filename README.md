@@ -84,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2574-left-and-right-sum-differences](https://github.com/TulsiKeswani/Leetcode_problems_solutions/tree/master/2574-left-and-right-sum-differences) |
 | [2643-row-with-maximum-ones](https://github.com/TulsiKeswani/Leetcode_problems_solutions/tree/master/2643-row-with-maximum-ones) |
 | [2798-number-of-employees-who-met-the-target](https://github.com/TulsiKeswani/Leetcode_problems_solutions/tree/master/2798-number-of-employees-who-met-the-target) |
+| [2942-find-words-containing-character](https://github.com/TulsiKeswani/Leetcode_problems_solutions/tree/master/2942-find-words-containing-character) |
 | [2974-minimum-number-game](https://github.com/TulsiKeswani/Leetcode_problems_solutions/tree/master/2974-minimum-number-game) |
 | [3024-type-of-triangle](https://github.com/TulsiKeswani/Leetcode_problems_solutions/tree/master/3024-type-of-triangle) |
 | [3159-find-occurrences-of-an-element-in-an-array](https://github.com/TulsiKeswani/Leetcode_problems_solutions/tree/master/3159-find-occurrences-of-an-element-in-an-array) |
@@ -204,6 +205,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1678-goal-parser-interpretation](https://github.com/TulsiKeswani/Leetcode_problems_solutions/tree/master/1678-goal-parser-interpretation) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/TulsiKeswani/Leetcode_problems_solutions/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/TulsiKeswani/Leetcode_problems_solutions/tree/master/2114-maximum-number-of-words-found-in-sentences) |
+| [2942-find-words-containing-character](https://github.com/TulsiKeswani/Leetcode_problems_solutions/tree/master/2942-find-words-containing-character) |
 | [3019-number-of-changing-keys](https://github.com/TulsiKeswani/Leetcode_problems_solutions/tree/master/3019-number-of-changing-keys) |
 | [3110-score-of-a-string](https://github.com/TulsiKeswani/Leetcode_problems_solutions/tree/master/3110-score-of-a-string) |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/TulsiKeswani/Leetcode_problems_solutions/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
