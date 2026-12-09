@@ -85,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2643-row-with-maximum-ones](https://github.com/TulsiKeswani/Leetcode_problems_solutions/tree/master/2643-row-with-maximum-ones) |
 | [2798-number-of-employees-who-met-the-target](https://github.com/TulsiKeswani/Leetcode_problems_solutions/tree/master/2798-number-of-employees-who-met-the-target) |
 | [2974-minimum-number-game](https://github.com/TulsiKeswani/Leetcode_problems_solutions/tree/master/2974-minimum-number-game) |
+| [3024-type-of-triangle](https://github.com/TulsiKeswani/Leetcode_problems_solutions/tree/master/3024-type-of-triangle) |
 | [3159-find-occurrences-of-an-element-in-an-array](https://github.com/TulsiKeswani/Leetcode_problems_solutions/tree/master/3159-find-occurrences-of-an-element-in-an-array) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/TulsiKeswani/Leetcode_problems_solutions/tree/master/3737-count-subarrays-with-majority-element-i) |
 ## Two Pointers
@@ -129,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0912-sort-an-array](https://github.com/TulsiKeswani/Leetcode_problems_solutions/tree/master/0912-sort-an-array) |
 | [1589-maximum-sum-obtained-of-any-permutation](https://github.com/TulsiKeswani/Leetcode_problems_solutions/tree/master/1589-maximum-sum-obtained-of-any-permutation) |
 | [2974-minimum-number-game](https://github.com/TulsiKeswani/Leetcode_problems_solutions/tree/master/2974-minimum-number-game) |
+| [3024-type-of-triangle](https://github.com/TulsiKeswani/Leetcode_problems_solutions/tree/master/3024-type-of-triangle) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -283,6 +285,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2520-count-the-digits-that-divide-a-number](https://github.com/TulsiKeswani/Leetcode_problems_solutions/tree/master/2520-count-the-digits-that-divide-a-number) |
 | [2652-sum-multiples](https://github.com/TulsiKeswani/Leetcode_problems_solutions/tree/master/2652-sum-multiples) |
 | [2894-divisible-and-non-divisible-sums-difference](https://github.com/TulsiKeswani/Leetcode_problems_solutions/tree/master/2894-divisible-and-non-divisible-sums-difference) |
+| [3024-type-of-triangle](https://github.com/TulsiKeswani/Leetcode_problems_solutions/tree/master/3024-type-of-triangle) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/TulsiKeswani/Leetcode_problems_solutions/tree/master/3658-gcd-of-odd-and-even-sums) |
 | [3783-mirror-distance-of-an-integer](https://github.com/TulsiKeswani/Leetcode_problems_solutions/tree/master/3783-mirror-distance-of-an-integer) |
 ## Matrix
@@ -470,4 +473,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/TulsiKeswani/Leetcode_problems_solutions/tree/master/0322-coin-change) |
+## Polygons
+|  |
+| ------- |
+| [3024-type-of-triangle](https://github.com/TulsiKeswani/Leetcode_problems_solutions/tree/master/3024-type-of-triangle) |
 <!---LeetCode Topics End-->
