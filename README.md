@@ -62,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0904-fruit-into-baskets](https://github.com/TulsiKeswani/Leetcode_problems_solutions/tree/master/0904-fruit-into-baskets) |
 | [0912-sort-an-array](https://github.com/TulsiKeswani/Leetcode_problems_solutions/tree/master/0912-sort-an-array) |
 | [0930-binary-subarrays-with-sum](https://github.com/TulsiKeswani/Leetcode_problems_solutions/tree/master/0930-binary-subarrays-with-sum) |
+| [0977-squares-of-a-sorted-array](https://github.com/TulsiKeswani/Leetcode_problems_solutions/tree/master/0977-squares-of-a-sorted-array) |
 | [0992-subarrays-with-k-different-integers](https://github.com/TulsiKeswani/Leetcode_problems_solutions/tree/master/0992-subarrays-with-k-different-integers) |
 | [1004-max-consecutive-ones-iii](https://github.com/TulsiKeswani/Leetcode_problems_solutions/tree/master/1004-max-consecutive-ones-iii) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/TulsiKeswani/Leetcode_problems_solutions/tree/master/1011-capacity-to-ship-packages-within-d-days) |
@@ -110,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0443-string-compression](https://github.com/TulsiKeswani/Leetcode_problems_solutions/tree/master/0443-string-compression) |
 | [0567-permutation-in-string](https://github.com/TulsiKeswani/Leetcode_problems_solutions/tree/master/0567-permutation-in-string) |
 | [0881-boats-to-save-people](https://github.com/TulsiKeswani/Leetcode_problems_solutions/tree/master/0881-boats-to-save-people) |
+| [0977-squares-of-a-sorted-array](https://github.com/TulsiKeswani/Leetcode_problems_solutions/tree/master/0977-squares-of-a-sorted-array) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/TulsiKeswani/Leetcode_problems_solutions/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/TulsiKeswani/Leetcode_problems_solutions/tree/master/2108-find-first-palindromic-string-in-the-array) |
 ## Sorting
@@ -129,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0442-find-all-duplicates-in-an-array](https://github.com/TulsiKeswani/Leetcode_problems_solutions/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0881-boats-to-save-people](https://github.com/TulsiKeswani/Leetcode_problems_solutions/tree/master/0881-boats-to-save-people) |
 | [0912-sort-an-array](https://github.com/TulsiKeswani/Leetcode_problems_solutions/tree/master/0912-sort-an-array) |
+| [0977-squares-of-a-sorted-array](https://github.com/TulsiKeswani/Leetcode_problems_solutions/tree/master/0977-squares-of-a-sorted-array) |
 | [1589-maximum-sum-obtained-of-any-permutation](https://github.com/TulsiKeswani/Leetcode_problems_solutions/tree/master/1589-maximum-sum-obtained-of-any-permutation) |
 | [2974-minimum-number-game](https://github.com/TulsiKeswani/Leetcode_problems_solutions/tree/master/2974-minimum-number-game) |
 | [3024-type-of-triangle](https://github.com/TulsiKeswani/Leetcode_problems_solutions/tree/master/3024-type-of-triangle) |
